@@ -19,13 +19,6 @@
 - [[In-Game UI Editor Screen]]
 - [[Available commands]]
 
-### Configuration
-- [[Weapon Configuration]]
-- [[Ammo UI Configuration]]
-- [[Heat UI Configuration]]
-- [[Client Configuration]]
-
 ### Troubleshooting
 - [[UI Not Appearing]]
-- [[Melee Not Working]]
 - [[Common Issues]]
