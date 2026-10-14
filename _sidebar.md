@@ -4,8 +4,6 @@
 
 ### Getting Started
 - [[Installation]]
-- [[Requirements]]
-- [[Compatibility]]
 
 ### Weapon Features
 - [[Toggleable Aiming]]
