@@ -12,7 +12,7 @@
 - [[Ads Constraint]]
 - [[Ads Relod Zoom Control]]
 - [[Multiple Weapon Sounds]]
-- [[Unlimited Magazine]]
+- [[Allow Unlimited mag capacity ]]
 - [[Water and Lava Effects]]
 
 ### Custom UI
