@@ -16,10 +16,8 @@
 - [[Water and Lava Effects]]
 
 ### Custom UI
-- [[Custom Ammo UI]]
-- [[Custom Heat UI]]
-- [[In-Game UI Editor]]
-- [[Reloading UI Definitions]]
+- [[In-Game UI Editor Screen]]
+- [[Available commands]]
 
 ### Configuration
 - [[Weapon Configuration]]
