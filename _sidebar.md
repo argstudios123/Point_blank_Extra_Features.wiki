@@ -10,12 +10,14 @@
 - [[Melee System]]
 - [[Reserve Ammo Counter]]
 - [[Ads Constraint]]
-- [[Ads Relod Zoom Control]]
+- [[Ads Releod Zoom Control]]
 - [[Multiple Weapon Sounds]]
 - [[Allow Unlimited mag capacity ]]
 - [[Water and Lava Effects]]
-- [[Overhaul fall back first person feature]]
+- [[Overhaul fallbackfirstperson feature]]
 - [[Bullet holes and Impact sounds]]
+- [[Custom Crosshairs]]
+
 
 ### Custom UI
 - [[In-Game UI Editor Screen]]
