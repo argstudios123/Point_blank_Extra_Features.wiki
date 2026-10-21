@@ -5,6 +5,7 @@ The `custom_crosshair` feature allows content pack creators to replace the defau
 #### 1. Point Blank Crosshair Layout
 
 Use the `pointblank` layout to display your custom crosshair texture using the Point Blank crosshair layout.
+put this inside the features section array
 
 **Example:**
 
