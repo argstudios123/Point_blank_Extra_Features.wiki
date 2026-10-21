@@ -10,7 +10,7 @@
 - [[Melee System]]
 - [[Reserve Ammo Counter]]
 - [[Ads Constraint]]
-- [[Ads Relod Zoom Control]]
+- [[Ads Reload Zoom Control]]
 - [[Multiple Weapon Sounds]]
 - [[Allow Unlimited mag capacity ]]
 - [[Water and Lava Effects]]
