@@ -5,6 +5,9 @@
 Point Blank Extra Features includes an in-game UI Editor that allows content pack creators to customize their weapon's Ammo UI and Heat UI without manually editing JSON files.
 
 The editor provides a live preview, allowing you to see your changes while adjusting UI elements.
+To Open it there are two ways  
+- Easiest one is simply use the shortcut key Ctrl + G to open the UI editor screen 
+- Use the command called "/pbui open ammo"  Remember this will ONLY open if you have admin server permissions 
 
 ## Ammo UI Editor
 
