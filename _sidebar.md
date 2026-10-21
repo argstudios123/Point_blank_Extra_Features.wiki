@@ -14,6 +14,8 @@
 - [[Multiple Weapon Sounds]]
 - [[Allow Unlimited mag capacity ]]
 - [[Water and Lava Effects]]
+- [[Overhaul fall back first person feature]]
+- [[Bullet holes and Impact sounds]]
 
 ### Custom UI
 - [[In-Game UI Editor Screen]]
